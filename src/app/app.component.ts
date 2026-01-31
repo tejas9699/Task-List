@@ -6,5 +6,17 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'Task_list_Logic';
+ newTask: string = '';
+ tasks: string[] = ['Study', 'Interview preparation'];
+
+ addTask() {
+  if(this.newTask.trim() !==''){
+ this.tasks.push(this.newTask);
+ this.newTask = '';
+  }
+ }
+
+ deleteTask(index:number) {
+  this.tasks.splice(index, 1);
+ }
 }

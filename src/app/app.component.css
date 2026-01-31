@@ -1,0 +1,21 @@
+h2{
+    text-align: center;
+    color: cadetblue;
+    font-size: 3rem;
+}
+
+.container{
+    
+text-align: center;
+    width: 500px;
+    background: rgb(90, 38, 38);
+}
+
+.body{
+    color:  white;
+    
+}
+
+button{
+    cursor: pointer;
+}
